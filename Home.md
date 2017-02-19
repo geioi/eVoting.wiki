@@ -2,3 +2,7 @@
 
 1. Rakenduse koodirepositooriumi üles seadmine
 
+2. Prototüüp
+
+3. Projektiplaan
+
