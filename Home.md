@@ -1,1 +1,4 @@
-Welcome to the eVoting wiki!
+## **Esimesel etapil esitatud tööd:**
+
+Rakenduse koodirepositooriumi üles seadmine
+
