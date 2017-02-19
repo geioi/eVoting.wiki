@@ -1,4 +1,4 @@
 **Esimesel etapil tehtud tööd:**
 
-Rakenduse koodirepositooriumi üles seadmine
+1. Rakenduse koodirepositooriumi üles seadmine
 
