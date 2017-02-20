@@ -1,1 +1,3 @@
-tekst![](https://cloud.githubusercontent.com/assets/16280237/23120907/ed681f6c-f766-11e6-8754-00e769fb147f.png)
+Avaleht:
+
+![](https://cloud.githubusercontent.com/assets/25663804/23123821/b4478130-f772-11e6-8646-aa9f1e03016a.PNG)
