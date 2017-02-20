@@ -1,4 +1,4 @@
-### **Vaated sisselogimata:**
+### **Vaated sisse logimata:**
 
 Avaleht:
 
@@ -12,14 +12,6 @@ Kandidaatide vaade:
 
 ![](https://cloud.githubusercontent.com/assets/25663804/23123984/5cbc017e-f773-11e6-8ba4-13f019edd030.PNG)
 
-Hääletamise vaade sisse logituna:
-
-![](https://cloud.githubusercontent.com/assets/25663804/23123980/59a1e71a-f773-11e6-9412-b82a928d8c75.PNG)
-
-Kandideerimise vaade sisse logituna:
-
-![](https://cloud.githubusercontent.com/assets/25663804/23124004/6c0bb340-f773-11e6-880e-e014bb509ac3.PNG)
-
 Tulemuste vaade:
 
 ![](https://cloud.githubusercontent.com/assets/25663804/23124003/6c06c22c-f773-11e6-8d41-0b47ae2c7d34.PNG)
@@ -27,3 +19,26 @@ Tulemuste vaade:
 Hääleta ja kandideeri vaated sisse logimata:
 
 ![](https://cloud.githubusercontent.com/assets/25663804/23123976/541cf488-f773-11e6-96ab-6c3e31d25ec9.PNG)
+
+
+### **Vaated sisselogitult:**
+
+Avaleht:
+
+![](https://raw.githubusercontent.com/geioi/eVoting/master/Protot%C3%BC%C3%BCp/avaleht_sisselogituna.png)
+
+Hääletamise vaade:
+
+![](https://raw.githubusercontent.com/geioi/eVoting/master/Protot%C3%BC%C3%BCp/h%C3%A4%C3%A4leta_sisselogituna.png)
+
+Kandideerimise vaade:
+
+![](https://raw.githubusercontent.com/geioi/eVoting/master/Protot%C3%BC%C3%BCp/kandideeri_sisselogituna.png)
+
+Kandidaadid:
+
+![](https://raw.githubusercontent.com/geioi/eVoting/master/Protot%C3%BC%C3%BCp/kandidaadid_sisselogituna.png)
+
+Tulemused:
+
+![](https://raw.githubusercontent.com/geioi/eVoting/master/Protot%C3%BC%C3%BCp/tulemused_sisselogituna.png)
