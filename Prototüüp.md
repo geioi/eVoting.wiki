@@ -21,3 +21,13 @@ Hääletamise vaade sisse logituna:
 Kandideerimise vaade sisse logituna:
 
 ![](https://cloud.githubusercontent.com/assets/25663804/23124004/6c0bb340-f773-11e6-880e-e014bb509ac3.PNG)
+
+
+Tulemuste vaade:
+
+![](https://cloud.githubusercontent.com/assets/25663804/23124003/6c06c22c-f773-11e6-8d41-0b47ae2c7d34.PNG)
+
+
+Hääleta ja kandideeri vaated sisse logimata:
+
+![](https://cloud.githubusercontent.com/assets/25663804/23123976/541cf488-f773-11e6-96ab-6c3e31d25ec9.PNG)
