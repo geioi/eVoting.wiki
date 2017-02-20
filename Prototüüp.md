@@ -1,1 +1,1 @@
-tekst!(https://cloud.githubusercontent.com/assets/16280237/23120907/ed681f6c-f766-11e6-8754-00e769fb147f.png)
+tekst![](https://cloud.githubusercontent.com/assets/16280237/23120907/ed681f6c-f766-11e6-8754-00e769fb147f.png)
