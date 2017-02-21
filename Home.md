@@ -1,5 +1,4 @@
-[Testkeskkond](eVoting.cs.ut.ee)
-
+Testkeskkond: eVoting.cs.ut.ee
 
 ***
 **Esimesel etapil tehtud tööd:**
