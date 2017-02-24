@@ -13,6 +13,8 @@ Bootstrap
 Xampp
 CPanel
 
+\\
+
 
 **Rollid:**
 
@@ -22,6 +24,7 @@ Andmebaasiga suhtlus - Geio Illus
 
 Front-end - Maria Belinska
 
+\\
 
 Igal meeskonna liikmel on oma roll, kuid oleme selles suhtes paindlikud - kui keegi vajab abi või kui kellelegi langeb liiga suur koormus, siis aitame ja jagame tööd. 
 
