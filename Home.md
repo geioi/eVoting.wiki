@@ -26,4 +26,8 @@
 
 1.1 Andmete salvestamine andmebaasi
 
+1.3 Agregeeritud andmete esitamine
+
+2.3 Autentimine (Facebook)
+
 ***
