@@ -18,6 +18,12 @@
 
 3.5 Testkeskkonna ülesseadmine
 
+2.9 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
+
 2.8 Mitmekeelne kasutajaliides
+
+1.8 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
+
+1.1 Andmete salvestamine andmebaasi
 
 ***
