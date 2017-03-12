@@ -20,7 +20,7 @@
 
 [1.3 Agregeeritud andmete esitamine](https://github.com/geioi/eVoting/blob/master/webpage/application/models/candidates.php#L12-L15)
 
-[1.8 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)](https://github.com/geioi/eVoting/blob/master/webpage/application/controllers/Sisselogimine.php#L10#L34-L38)
+[1.8 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)](https://github.com/geioi/eVoting/blob/master/webpage/application/controllers/Sisselogimine.php#L34-L38)
 
 2.3 Autentimine (Facebook)
 
