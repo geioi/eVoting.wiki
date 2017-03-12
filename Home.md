@@ -26,8 +26,6 @@
 
 2.8 Mitmekeelne kasutajaliides
 
-3.5 Testkeskkonna ülesseadmine
-
 [2.9 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)](https://github.com/geioi/eVoting/blob/master/webpage/application/controllers/Kandideeri.php#L16-L24)
 
 3.5 Testkeskkonna ülesseadmine
