@@ -1,4 +1,4 @@
-[Testkeskkond](https://eVoting.cs.ut.ee)
+[Testkeskkond](http://eVoting.cs.ut.ee)
 
 
 ***
