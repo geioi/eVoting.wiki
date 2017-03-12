@@ -16,7 +16,7 @@
 ***
 **Teisel etapil tehtud tööd:**
 
-[1.1 Andmete salvestamine andmebaasi](https://github.com/geioi/eVoting/blob/master/webpage/application/models/User.php#L14-L17)
+[1.1 Andmete salvestamine andmebaasi](https://github.com/geioi/eVoting/blob/master/webpage/application/models/Registreeri.php#L26-L27)
 
 [1.3 Agregeeritud andmete esitamine](https://github.com/geioi/eVoting/blob/master/webpage/application/models/candidates.php#L12-L15)
 
