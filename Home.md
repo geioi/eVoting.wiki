@@ -1,4 +1,5 @@
-Testkeskkond: **eVoting.cs.ut.ee**
+[Testkeskkond](eVoting.cs.ut.ee)
+
 
 ***
 **Esimesel etapil tehtud tööd:**
@@ -9,5 +10,14 @@ Testkeskkond: **eVoting.cs.ut.ee**
 
 3. Projektiplaan
 
+
+***
+
+***
+**Teisel etapil tehtud tööd:**
+
+3.5 Testkeskkonna ülesseadmine
+
+2.8 Mitmekeelne kasutajaliides
 
 ***
