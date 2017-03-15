@@ -22,8 +22,6 @@
 
 [1.8 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)](https://github.com/geioi/eVoting/blob/master/webpage/application/controllers/Sisselogimine.php#L34-L38)
 
-2.3 Autentimine (Facebook)
-
 2.8 Mitmekeelne kasutajaliides
 
 [2.9 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)](https://github.com/geioi/eVoting/blob/master/webpage/application/controllers/Kandideeri.php#L16-L24)
