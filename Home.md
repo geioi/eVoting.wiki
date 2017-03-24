@@ -29,3 +29,15 @@
 3.5 Testkeskkonna ülesseadmine
 
 ***
+
+***
+**Kolmandal etapil tehtud tööd:**
+
+[2.5 Google maps](https://github.com/geioi/eVoting/commit/44780105188803892ee2e591ba0a798d3809d197) (avalehel)
+
+[2.4 AJAX](https://github.com/geioi/eVoting/commit/7c39e7e9befb8f615c6a4e65a30c118af5b3c5f0) (kui vajutada nuppu 'Hääleta', siis kuvatakse alla teade 'Aitäh, et hääletasid!')
+
+[1.6 Interaktiivne abiinfo](https://github.com/geioi/eVoting/commit/0d4f0cceff7bcef4dd52f4daab0f3fa36288785f)
+
+
+***
