@@ -37,7 +37,7 @@
 
 [2.4 AJAX](https://github.com/geioi/eVoting/commit/7c39e7e9befb8f615c6a4e65a30c118af5b3c5f0) (kui vajutada nuppu 'Hääleta', siis kuvatakse alla teade 'Aitäh, et hääletasid!')
 
-[1.6 Interaktiivne abiinfo](https://github.com/geioi/eVoting/commit/0d4f0cceff7bcef4dd52f4daab0f3fa36288785f) (kui liikuda kursoriga 'Registreeri' nupu peale)
+[1.6 Interaktiivne abiinfo](https://github.com/geioi/eVoting/commit/0d4f0cceff7bcef4dd52f4daab0f3fa36288785f) (kui liikuda kursoriga 'Registreeri' menüünupu peale)
 
 
 ***
