@@ -39,5 +39,7 @@
 
 [1.6 Interaktiivne abiinfo](https://github.com/geioi/eVoting/commit/0d4f0cceff7bcef4dd52f4daab0f3fa36288785f) (kui liikuda kursoriga 'Registreeri' menüünupu peale)
 
+2.3 Autentimine (Facebook)
+
 
 ***
