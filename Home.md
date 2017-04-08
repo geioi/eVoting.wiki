@@ -43,3 +43,12 @@
 
 
 ***
+
+***
+**Neljandal etapil tehtud tööd:**
+
+[2.2 Pangalink](https://github.com/geioi/eVoting/commit/ab7bd817f4a745492f680a561b230cb3320110a2) [Video](https://www.youtube.com/watch?v=Xeu1nYQXtOM)
+
+[2.7 XML-põhiste keelte kooskasutus](https://github.com/geioi/eVoting/commit/565e3a1a8d9c60edd4b2154acf2000af62f5c0d3) 
+
+***
