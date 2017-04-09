@@ -57,4 +57,6 @@
 
 [2.1 Andmete surumine (st. data push)](https://github.com/geioi/eVoting/blob/master/webpage/js/poll.js)
 
+[1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele](https://github.com/geioi/eVoting/blob/master/webpage/js/candidates.js)
+
 ***
