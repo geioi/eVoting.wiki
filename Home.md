@@ -55,6 +55,6 @@
 
 [1.3 Agregeeritud andmete esitamine](https://github.com/geioi/eVoting/blob/master/webpage/application/models/candidates.php#L12-L18)
 
-[2.1 Andmete surumine (st. data push)] (https://github.com/geioi/eVoting/blob/master/webpage/js/poll.js)
+[2.1 Andmete surumine (st. data push)] (https://github.com/geioi/eVoting/blob/master/webpage/js/poll.js#L1-L27)
 
 ***
