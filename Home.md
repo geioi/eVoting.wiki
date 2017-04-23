@@ -66,6 +66,6 @@
 
 [1.9 CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili](https://github.com/geioi/eVoting/blob/master/webpage/application/views/header.php#L8-L11)
 
-[1.5 Leheosade hilisem laadimine]
+[1.5 Leheosade hilisem laadimine](https://github.com/geioi/eVoting/blob/master/webpage/js/candidates.js#L155-L164) (Tulemuste lehel näidatakse peale nupu vajutust rohkem kandidaate)
 
 ***
