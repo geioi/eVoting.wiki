@@ -64,7 +64,7 @@
 ***
 **Viiendal etapil tehtud tööd:**
 
-[1.9 CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili] (https://github.com/geioi/eVoting/blob/master/webpage/application/views/header.php#L8-L11)
+[1.9 CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili](https://github.com/geioi/eVoting/blob/master/webpage/application/views/header.php#L8-L11)
 
 [1.5 Leheosade hilisem laadimine]
 
