@@ -60,3 +60,12 @@
 [1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele](https://github.com/geioi/eVoting/blob/master/webpage/js/candidates.js)
 
 ***
+
+***
+**Viiendal etapil tehtud tööd:**
+
+[1.9 CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili]
+
+[1.5 Leheosade hilisem laadimine]
+
+***
