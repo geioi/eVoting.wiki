@@ -53,7 +53,7 @@
 
 [1.2 Andmebaasi andmete esitamine (sh. JOIN lause)](https://github.com/geioi/eVoting/blob/master/webpage/evoting.sql#L163)
 
-[1.3 Agregeeritud andmete esitamine](https://github.com/geioi/eVoting/blob/master/webpage/application/models/candidates.php#L12-L18)
+[1.3 Agregeeritud andmete esitamine](https://github.com/geioi/eVoting/blob/master/webpage/application/models/candidates.php#L18-L24)
 
 [2.1 Andmete surumine (st. data push)](https://github.com/geioi/eVoting/blob/master/webpage/js/poll.js)
 
