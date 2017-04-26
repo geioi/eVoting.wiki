@@ -51,7 +51,7 @@
 
 [2.7 XML-põhiste keelte kooskasutus](https://github.com/geioi/eVoting/commit/565e3a1a8d9c60edd4b2154acf2000af62f5c0d3)
 
-[1.2 Andmebaasi andmete esitamine (sh. JOIN lause)](https://github.com/geioi/eVoting/blob/master/webpage/evoting.sql#L137)
+[1.2 Andmebaasi andmete esitamine (sh. JOIN lause)](https://github.com/geioi/eVoting/blob/master/webpage/evoting.sql#L163)
 
 [1.3 Agregeeritud andmete esitamine](https://github.com/geioi/eVoting/blob/master/webpage/application/models/candidates.php#L12-L18)
 
