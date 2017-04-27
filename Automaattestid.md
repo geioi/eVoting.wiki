@@ -1,4 +1,4 @@
-Automaattestid on loodud Firefox Selenium IDEga.
+Automaattestid on loodud Firefox Selenium IDEga. Testide jooksutamiseks tuleb avada fail 'main'.
 
 Testid asuvad [siin](https://github.com/geioi/eVoting/tree/master/webpage/automaattestid)
 
