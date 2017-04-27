@@ -3,10 +3,10 @@ Automaattestid on loodud Firefox Selenium IDEga. Testide jooksutamiseks tuleb av
 Testid asuvad [siin](https://github.com/geioi/eVoting/tree/master/webpage/automaattestid)
 
 Automaattestidega testime järgnevaid funktsionaalsusi:
-* Kandidaatide vaatamine (võimalik ilma sisse logimata)
+* Kandidaatide vaatamine
 * Sisse logimine
-* Hääletamine ja hääle tühistamine (võimalik sisse logitult)
-* Kandideerimine (võimalik sisse logitult)
+* Hääletamine ja hääle tühistamine
+* Kandideerimine
 * Tulemuste vaatamine piirkonna järgi
 * Tulemuste vaatamine erakonna järgi
 * Otsimine kandidaadi järgi
