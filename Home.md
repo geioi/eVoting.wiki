@@ -73,6 +73,6 @@
 ***
 **Kuuendal etapil tehtud tööd:**
 
-[3.3 Automaattestid: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili](https://github.com/geioi/eVoting/wiki/Automaattestid)
+[3.3 Automaattestid](https://github.com/geioi/eVoting/wiki/Automaattestid)
 
 ***
