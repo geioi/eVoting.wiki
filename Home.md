@@ -69,3 +69,10 @@
 [1.5 Leheosade hilisem laadimine](https://github.com/geioi/eVoting/blob/master/webpage/js/candidates.js#L149-L156) (Tulemuste lehel näidatakse peale nupu vajutust rohkem kandidaate)
 
 ***
+
+***
+**Kuuendal etapil tehtud tööd:**
+
+[3.3 Automaattestid: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili](https://github.com/geioi/eVoting/wiki/Automaattestid)
+
+***
