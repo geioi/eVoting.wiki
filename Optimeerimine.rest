@@ -1,4 +1,4 @@
-(({}))Google PageSpeed hinnangud enne optimeerimise alustamist:
+Google PageSpeed hinnangud enne optimeerimise alustamist:
 Home : Mobile – 51, Desktop – 68
 Kandidaadid: Mobile – 54, Desktop – 68
 Tulemused: Mobile – 60, Desktop – 74
