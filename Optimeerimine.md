@@ -17,6 +17,8 @@ Kliendile saadetavate andmete kokku surumine enne saatmist vähendab  lehe laadi
 Kokkusurumise teostasime .htaccess faili kaudu, kasutades Apache mod_deflate moodulit, et suruda kokku kõik .js, .css, .html ja .php laienditega failid.
 
 
+Kokkusurumise tulemusel kadus ka vajadus .html, .css ja .js failide minify-mise järele, kuna saadav kasu sellest oleks vaid mõni üksik kB.
+
 Selle lahenduse tulemusel paranesid hinnangud järgmiselt:
 * Home: Mobile +7, Desktop +13
 * Kandidaadid: Mobile +16, Desktop +19
@@ -43,6 +45,8 @@ Selle lahenduse tulemusel paranesid hinnangud järgmiselt:
 * Kandidaadid: Mobile +4, Desktop +2
 * Tulemused: Mobile +4, Desktop +2
 * Login: Mobile +4, Desktop +2
+
+
 
 
 Lõpuks:
