@@ -1,10 +1,10 @@
-# Google PageSpeed hinnangud enne optimeerimise alustamist:
+Google PageSpeed hinnangud enne optimeerimise alustamist:
 * Home: Mobile – 51, Desktop – 68
 * Kandidaadid: Mobile – 54, Desktop – 68
 * Tulemused: Mobile – 60, Desktop – 74
 * Login: Mobile – 59, Desktop 72
 
-# Soovitatud lahendused optimeerimiseks:
+Soovitatud lahendused optimeerimiseks:
 * Enable Compression
 * Eliminate render-blocking JS and CSS in above-the-fold content
 * Leverage Browser Caching
@@ -72,7 +72,7 @@ HTTP päisesse lisatakse, kui kaua staatilisi ressursse mälus meeles hoida. Tä
 `</ifModule>`  
 
 
-# Selle lahenduse tulemusel paranesid hinnangud järgmiselt:
+Selle lahenduse tulemusel paranesid hinnangud järgmiselt:
 * Home: Mobile +7, Desktop +6
 * Kandidaadid: Mobile +1, Desktop +2
 * Tulemused: Mobile +1,  Desktop +2
@@ -83,14 +83,14 @@ HTTP päisesse lisatakse, kui kaua staatilisi ressursse mälus meeles hoida. Tä
 Javascripti failid laaditakse tagataustal, lubades lehe sisu näidata ilma nendeta, säästes lehe laadimisaega.
 Selle teostamiseks lisasime scriptide tagidele defer atribuudi, et scriptid laetaks siiski õiges järjekorras (st. jQuery esimesena).
 
-# Selle lahenduse tulemusel paranesid hinnangud järgmiselt:
+Selle lahenduse tulemusel paranesid hinnangud järgmiselt:
 * Home: Mobile +0, Desktop +0
 * Kandidaadid: Mobile +4, Desktop +2
 * Tulemused: Mobile +4, Desktop +2
 * Login: Mobile +4, Desktop +2
 
 
-# Optimeerimise lõpuks olid hinnangud:
+Optimeerimise lõpuks olid hinnangud:
 * Home: Mobile – 64, Desktop 89
 * Kandidaadid: Mobile – 75, Desktop 91
 * Tulemused: Mobile – 75, Desktop 90
