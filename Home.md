@@ -75,4 +75,8 @@
 
 [3.3 Automaattestid](https://github.com/geioi/eVoting/wiki/Automaattestid)
 
+[3.2 Päringute arvu ja mahu piiramine](https://github.com/geioi/eVoting/wiki/Optimeerimine)
+
+[3.4 Jõudlustestid](https://github.com/geioi/eVoting/wiki/Jõudlustestid)
+
 ***
