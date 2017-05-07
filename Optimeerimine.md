@@ -32,7 +32,7 @@ Selle lahenduse tulemusel paranesid hinnangud järgmiselt:
 
 ### Leverage browser caching
 
-HTTP päisesse lisatakse, kui kaua staatilisi ressursse mälus meeles hoida. Tänu sellele ei pea klient serverilt neid ressursse iga kord uuesti alla laadima.
+HTTP päisesse lisatakse info, kui kaua staatilisi ressursse mälus meeles hoida. Tänu sellele ei pea klient serverilt neid ressursse iga kord uuesti alla laadima.
 
 .htaccess failis tehtud muudatused:
 
@@ -80,8 +80,8 @@ Selle lahenduse tulemusel paranesid hinnangud järgmiselt:
 
 ### Eliminate render-blocking Javascript in above-the-fold content
 
-Javascripti failid laaditakse tagataustal, lubades lehe sisu näidata ilma nendeta, säästes lehe laadimisaega.
-Selle teostamiseks lisasime scriptide tagidele defer atribuudi, et scriptid laetaks siiski õiges järjekorras (st. jQuery esimesena).
+Javascripti failid laaditakse tagataustal, lubades lehe sisu näidata ilma nendeta ja säästes sellega lehe laadimisaega.
+Selle teostamiseks lisasime scriptide tagidele defer atribuudi, et scriptid laetaks hiljem, kuid siiski õiges järjekorras (st. jQuery esimesena).
 
 Selle lahenduse tulemusel paranesid hinnangud järgmiselt:
 * Home: Mobile +0, Desktop +0
