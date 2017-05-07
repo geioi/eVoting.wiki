@@ -47,10 +47,7 @@ HTTP päisesse lisatakse info, kui kaua staatilisi ressursse mälus meeles hoida
   `ExpiresByType application/xhtml+xml "access plus 600 seconds"`  
 `</ifModule>`  
   
-`<ifModule mod_headers.c>`  
-  `<filesMatch ".(ico|jpe?g|png|gif|swf)$">`  
-    `Header set Cache-Control "max-age=2592000, public"`  
-  `</filesMatch>`  
+`<ifModule mod_headers.c>`   
   `<filesMatch ".(css)$">`  
     `Header set Cache-Control "max-age=604800, public"`  
   `</filesMatch>`  
