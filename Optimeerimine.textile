@@ -11,7 +11,7 @@ Leverage Browser Caching
 Minify HTML, JS, CSS
 Prioritize visible content
 
-*Enable compression*
+**Enable compression**
 
 Kliendile saadetavate andmete kokku surumine enne saatmist vähendab  lehe laadimisaega, kuna serveri poolt saadetav andmemaht on väiksem. 
 Kokkusurumise teostasime .htaccess faili kaudu, kasutades Apache mod_deflate moodulit, et suruda kokku kõik .js, .css, .html ja .php laienditega failid.
