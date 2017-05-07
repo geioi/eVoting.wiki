@@ -33,8 +33,8 @@ Selle lahenduse tulemusel paranesid hinnangud järgmiselt:
 ### Leverage browser caching
 
 HTTP päisesse lisatakse, kui kaua staatilisi ressursse mälus meeles hoida. Tänu sellele ei pea klient serverilt neid ressursse iga kord uuesti alla laadima.
-.htaccess failis tehtud muudatused:
 
+.htaccess failis tehtud muudatused:
 `<ifModule mod_expires.c>`  
   `ExpiresActive On`  
   `ExpiresDefault "access plus 1 seconds"`   
