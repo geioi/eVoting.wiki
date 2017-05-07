@@ -16,11 +16,11 @@ Prioritize visible content
 Kliendile saadetavate andmete kokku surumine enne saatmist vähendab  lehe laadimisaega, kuna serveri poolt saadetav andmemaht on väiksem. 
 Kokkusurumise teostasime .htaccess faili kaudu, kasutades Apache mod_deflate moodulit, et suruda kokku kõik .js, .css, .html ja .php laienditega failid.
 
-@<ifModule mod_deflate.c>
+bc<ifModule mod_deflate.c>
 <filesMatch ".(css|js|x?html?|php)$">
 SetOutputFilter DEFLATE
 </filesMatch>
-</ifModule>@
+</ifModule>
 
 Selle lahenduse tulemusel paranesid hinnangud järgmiselt:
 Home: Mobile +7, Desktop +13
