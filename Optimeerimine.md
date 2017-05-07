@@ -18,10 +18,10 @@ Kokkusurumise teostasime .htaccess faili kaudu, kasutades Apache mod_deflate moo
 
 
 Selle lahenduse tulemusel paranesid hinnangud järgmiselt:
-Home: Mobile +7, Desktop +13
-Kandidaadid: Mobile +16, Desktop +19
-Tulemused: Mobile +10, Desktop +12
-Login: Mobile +10, Desktop +15
+* Home: Mobile +7, Desktop +13
+* Kandidaadid: Mobile +16, Desktop +19
+* Tulemused: Mobile +10, Desktop +12
+* Login: Mobile +10, Desktop +15
 
 ### Leverage browser caching
 
@@ -29,24 +29,24 @@ HTTP päisesse lisatakse, kui kaua staatilisi ressursse mälus meeles hoida. Tä
 .htaccess failis tehtud muudatused:
 
 Selle lahenduse tulemusel paranesid hinnangud järgmiselt:
-Home: Mobile +7, Desktop +6
-Kandidaadid: Mobile +1, Desktop +2
-Tulemused: Mobile +1,  Desktop +2
-Login: Mobile +2, Desktop +2
+* Home: Mobile +7, Desktop +6
+* Kandidaadid: Mobile +1, Desktop +2
+* Tulemused: Mobile +1,  Desktop +2
+* Login: Mobile +2, Desktop +2
 
 ### Eliminate render-blocking Javascript in above-the-fold content
 
 Javascripti failid laaditakse tagataustal, lubades lehe sisu näidata ilma nendeta, säästes lehe laadimisaega.
 Selle teostamiseks lisasime scriptide tagidele defer atribuudi, et scriptid laetaks siiski õiges järjekorras (st. jQuery esimesena).
 Selle lahenduse tulemusel paranesid hinnangud järgmiselt:
-Home: Mobile +0, Desktop +0
-Kandidaadid: Mobile +4, Desktop +2
-Tulemused: Mobile +4, Desktop +2
-Login: Mobile +4, Desktop +2
+* Home: Mobile +0, Desktop +0
+* Kandidaadid: Mobile +4, Desktop +2
+* Tulemused: Mobile +4, Desktop +2
+* Login: Mobile +4, Desktop +2
 
 
 Lõpuks:
-Home: Mobile – 64, Desktop 89
-Kandidaadid: Mobile – 75, Desktop 91
-Tulemused: Mobile – 75, Desktop 90
-Login: Mobile – 75, Desktop 91
+* Home: Mobile – 64, Desktop 89
+* Kandidaadid: Mobile – 75, Desktop 91
+* Tulemused: Mobile – 75, Desktop 90
+* Login: Mobile – 75, Desktop 91
