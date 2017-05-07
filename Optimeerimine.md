@@ -1,15 +1,15 @@
 Google PageSpeed hinnangud enne optimeerimise alustamist:
-* Home : Mobile – 51, Desktop – 68
+* Home: Mobile – 51, Desktop – 68
 * Kandidaadid: Mobile – 54, Desktop – 68
 * Tulemused: Mobile – 60, Desktop – 74
 * Login: Mobile – 59, Desktop 72
 
 Soovitatud lahendused optimeerimiseks:
-Enable Compression
-Eliminate render-blocking JS and CSS in above-the-fold content
-Leverage Browser Caching
-Minify HTML, JS, CSS
-Prioritize visible content
+* Enable Compression
+* Eliminate render-blocking JS and CSS in above-the-fold content
+* Leverage Browser Caching
+* Minify HTML, JS, CSS
+* Prioritize visible content
 
 ### Enable compression
 
