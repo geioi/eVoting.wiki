@@ -11,7 +11,7 @@ Leverage Browser Caching
 Minify HTML, JS, CSS
 Prioritize visible content
 
-###Enable compression
+### Enable compression
 
 Kliendile saadetavate andmete kokku surumine enne saatmist vähendab  lehe laadimisaega, kuna serveri poolt saadetav andmemaht on väiksem. 
 Kokkusurumise teostasime .htaccess faili kaudu, kasutades Apache mod_deflate moodulit, et suruda kokku kõik .js, .css, .html ja .php laienditega failid.
@@ -22,7 +22,9 @@ Home: Mobile +7, Desktop +13
 Kandidaadid: Mobile +16, Desktop +19
 Tulemused: Mobile +10, Desktop +12
 Login: Mobile +10, Desktop +15
-Leverage browser caching
+
+### Leverage browser caching
+
 HTTP päisesse lisatakse, kui kaua staatilisi ressursse mälus meeles hoida. Tänu sellele ei pea klient serverilt neid ressursse iga kord uuesti alla laadima.
 .htaccess failis tehtud muudatused:
 
@@ -31,7 +33,9 @@ Home: Mobile +7, Desktop +6
 Kandidaadid: Mobile +1, Desktop +2
 Tulemused: Mobile +1,  Desktop +2
 Login: Mobile +2, Desktop +2
-Eliminate render-blocking Javascript in above-the-fold content
+
+### Eliminate render-blocking Javascript in above-the-fold content
+
 Javascripti failid laaditakse tagataustal, lubades lehe sisu näidata ilma nendeta, säästes lehe laadimisaega.
 Selle teostamiseks lisasime scriptide tagidele defer atribuudi, et scriptid laetaks siiski õiges järjekorras (st. jQuery esimesena).
 Selle lahenduse tulemusel paranesid hinnangud järgmiselt:
