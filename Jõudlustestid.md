@@ -1,1 +1,2 @@
-Siia on veel tekst ilmumas...
+![javaw_2017-05-07_16-00-18](https://cloud.githubusercontent.com/assets/16280237/25781341/a7734eac-3341-11e7-80a6-437e7d191670.png)
+![javaw_2017-05-07_16-02-13](https://cloud.githubusercontent.com/assets/16280237/25781342/a78cfc6c-3341-11e7-92e7-ef65cfff5f00.png)
