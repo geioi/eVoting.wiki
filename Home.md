@@ -80,3 +80,12 @@
 [3.4 Jõudlustestid](https://github.com/geioi/eVoting/wiki/Jõudlustestid)
 
 ***
+
+***
+**Seitsmes etapp:**
+
+Funktsionaalsus on valmis
+
+[Turvaauk parandatud](https://github.com/geioi/eVoting/commit/6a5d2a3a6a679a0d72838935fb034ef4321b64ff)
+
+***
